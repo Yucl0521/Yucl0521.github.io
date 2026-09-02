@@ -34,7 +34,7 @@ const translations = {
     "education.advisor": "Prof. Liqiang Nie",
     "education.item1After": ".",
     "education.item2": "B.S. in Data Science and Big Data Technology, School of Software, Shandong University.",
-    "footer.updated": "Last updated: August 2026."
+    "footer.updated": "Last updated: 09-02-2026"
   },
   zh: {
     "nav.news": "动态",
@@ -71,7 +71,7 @@ const translations = {
     "education.advisor": "聂礼强教授",
     "education.item1After": "。",
     "education.item2": "山东大学软件学院数据科学与大数据技术专业学士。",
-    "footer.updated": "最后更新：2026 年 8 月。"
+    "footer.updated": "最后更新：09-02-2026"
   }
 };
 
