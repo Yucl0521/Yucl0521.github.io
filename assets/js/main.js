@@ -30,7 +30,9 @@ const translations = {
     "honors.item4": "Shandong University Master's Freshman First-Class Scholarship",
     "honors.item5": "National Third Prize, Huawei Cup — China Postgraduate Mathematical Contest in Modeling",
     "education.title": "📖 Educations",
-    "education.item1": "Ph.D. Candidate in Artificial Intelligence, School of Software, Shandong University. Mentor: Prof. Liqiang Nie.",
+    "education.item1Before": "Ph.D. Candidate in Artificial Intelligence, School of Software, Shandong University. Mentor: ",
+    "education.advisor": "Prof. Liqiang Nie",
+    "education.item1After": ".",
     "education.item2": "B.S. in Data Science and Big Data Technology, School of Software, Shandong University.",
     "footer.updated": "Last updated: August 2026."
   },
@@ -65,7 +67,9 @@ const translations = {
     "honors.item4": "山东大学硕士新生一等学业奖学金",
     "honors.item5": "“华为杯”中国研究生数学建模竞赛全国三等奖",
     "education.title": "📖 教育经历",
-    "education.item1": "山东大学软件学院人工智能专业博士研究生，导师：聂礼强教授。",
+    "education.item1Before": "山东大学软件学院人工智能专业博士研究生，导师：",
+    "education.advisor": "聂礼强教授",
+    "education.item1After": "。",
     "education.item2": "山东大学软件学院数据科学与大数据技术专业学士。",
     "footer.updated": "最后更新：2026 年 8 月。"
   }

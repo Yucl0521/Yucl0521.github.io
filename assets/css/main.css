@@ -58,7 +58,7 @@ button { font: inherit; }
 .venue { margin: 0 0 4px; color: #a15431; font-size: .76rem; font-weight: 700; }
 .paper-content h3 { margin: 0; color: var(--heading); font-size: 1rem; line-height: 1.45; font-weight: 700; }
 .authors { margin: 7px 0 0; color: #555f69; font-size: .85rem; line-height: 1.55; }
-.paper-links { display: flex; gap: 10px; margin-top: 7px; font-size: .84rem; font-weight: 650; }
+.paper-links { display: inline-flex; gap: 8px; margin-left: 8px; font-size: 1em; font-weight: 650; }
 
 .patent-list { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
 .patent-list li { display: grid; grid-template-columns: 188px minmax(0, 1fr); gap: 18px; padding-bottom: 13px; border-bottom: 1px solid var(--line); }

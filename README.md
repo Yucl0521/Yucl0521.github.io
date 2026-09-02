@@ -1,4 +1,4 @@
-# Chenglong Yu's Homepage — V1
+# Chenglong Yu's Homepage 
 
 ## 目录结构
 
