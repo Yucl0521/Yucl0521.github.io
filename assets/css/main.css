@@ -36,6 +36,7 @@ button { font: inherit; }
 .sidebar-links { margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .88rem; }
 .sidebar-links li { display: flex; align-items: baseline; gap: 8px; margin: 8px 0; }
 .sidebar-links li > span { width: 17px; color: #7b8792; font-size: .8rem; text-align: center; }
+.visitor-globe { width: 210px; max-width: 100%; margin-top: 24px; }
 
 .content { min-width: 0; max-width: 760px; }
 .intro { padding: 6px 0 24px; }
