@@ -30,13 +30,15 @@ button { font: inherit; }
 .menu-toggle span:not(.sr-only) { display: block; width: 22px; height: 2px; margin: 4px 0; background: var(--heading); }
 
 .page-shell { display: grid; grid-template-columns: 235px minmax(0, 1fr); gap: 64px; width: min(1060px, calc(100% - 48px)); margin: 0 auto; padding: 54px 0 70px; }
-.sidebar { position: sticky; top: 102px; align-self: start; }
-.portrait { display: block; width: 210px; height: 252px; object-fit: cover; object-position: center 28%; border-radius: 5px; background: var(--soft); }
+.sidebar { --profile-width: 210px; position: sticky; top: 102px; align-self: start; }
+.portrait { display: block; width: var(--profile-width); height: 252px; object-fit: cover; object-position: center 28%; border-radius: 5px; background: var(--soft); }
 .sidebar h2 { margin: 18px 0 14px; color: var(--heading); font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; }
 .sidebar-links { margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .88rem; }
 .sidebar-links li { display: flex; align-items: baseline; gap: 8px; margin: 8px 0; }
 .sidebar-links li > span { width: 17px; color: #7b8792; font-size: .8rem; text-align: center; }
-.visitor-map { width: 180px; max-width: 100%; margin-top: 24px; }
+.visitor-map { width: var(--profile-width); max-width: 100%; margin-top: 24px; }
+.visitor-map * { max-width: 100% !important; }
+.visitor-map img, .visitor-map canvas { display: block; width: 100% !important; height: auto !important; }
 
 .content { min-width: 0; max-width: 760px; }
 .intro { padding: 6px 0 24px; }
@@ -85,8 +87,8 @@ button { font: inherit; }
   .site-nav a, .language-switch { padding: 9px 10px; }
   .language-switch { text-align: left; }
   .page-shell { grid-template-columns: 1fr; gap: 40px; width: min(680px, calc(100% - 34px)); padding-top: 35px; }
-  .sidebar { position: static; }
-  .portrait { width: 180px; height: 216px; }
+  .sidebar { --profile-width: 180px; position: static; }
+  .portrait { height: 216px; }
   .content { max-width: none; }
 }
 
